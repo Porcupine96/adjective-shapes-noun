@@ -1,0 +1,41 @@
+font.family: serif
+font.serif: CMU Serif, Computer Modern Roman, Latin Modern Roman, DejaVu Serif
+mathtext.fontset: cm
+font.size: 9
+axes.titlesize: 9
+axes.labelsize: 9
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8
+
+axes.linewidth: 0.6
+axes.spines.top: False
+axes.spines.right: False
+axes.titleweight: regular
+axes.titlepad: 4
+
+axes.grid: True
+grid.linewidth: 0.4
+grid.alpha: 0.4
+grid.color: 0.7
+
+xtick.direction: out
+ytick.direction: out
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.major.size: 3
+ytick.major.size: 3
+
+lines.linewidth: 1.4
+lines.solid_capstyle: round
+
+legend.frameon: False
+legend.handlelength: 1.6
+legend.borderpad: 0.2
+
+figure.dpi: 150
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+pdf.fonttype: 42
+ps.fonttype: 42
