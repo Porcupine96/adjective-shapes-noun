@@ -37,6 +37,14 @@
   <!-- ===================================================================== -->
   <text x="40" y="42" font-size="17" font-weight="700" fill="#0f172a">(A)  Selecting nouns and building the two embedding variants</text>
 
+  <!-- Variant legend -->
+  <circle cx="700" cy="36" r="9.5" fill="#1e3a8a"/>
+  <text x="700" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  <text x="716" y="41" font-size="11.5" fill="#334155">adjective-present variant</text>
+  <circle cx="900" cy="36" r="9.5" fill="#1e3a8a"/>
+  <text x="900" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  <text x="916" y="41" font-size="11.5" fill="#334155">adjective-removed variant</text>
+
   <!-- Stage labels -->
   <text x="130" y="80" font-size="13" font-weight="700" fill="#64748b" letter-spacing="2">STAGE 1</text>
   <text x="130" y="100" font-size="14" font-weight="600" fill="#0f172a">Transcript</text>
@@ -92,7 +100,9 @@
 
   <!-- Variant 1: adjective-present -->
   <rect x="842" y="176" width="362" height="54" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
-  <text x="856" y="195" font-size="11.5" font-weight="700" fill="#1e3a8a">adjective-present variant</text>
+  <circle cx="866" cy="191" r="9.5" fill="#1e3a8a"/>
+  <text x="866" y="195" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  <text x="882" y="195" font-size="11.5" font-weight="700" fill="#1e3a8a">adjective-present variant</text>
   <text x="856" y="218" font-size="14" fill="#0f172a">...have a <tspan font-weight="700" fill="#2563eb">small</tspan> opening</text>
   <rect x="1088" y="184" width="52" height="22" rx="11" fill="#ecfdf5" stroke="#0d9488" stroke-width="1"/>
   <text x="1114" y="199" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">TRAIN</text>
@@ -101,7 +111,9 @@
 
   <!-- Variant 2: adjective-removed -->
   <rect x="842" y="236" width="362" height="60" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
-  <text x="856" y="255" font-size="11.5" font-weight="700" fill="#1e3a8a">adjective-removed variant</text>
+  <circle cx="866" cy="251" r="9.5" fill="#1e3a8a"/>
+  <text x="866" y="255" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  <text x="882" y="255" font-size="11.5" font-weight="700" fill="#1e3a8a">adjective-removed variant</text>
   <text x="856" y="276" font-size="14" fill="#0f172a">...have <tspan font-weight="700" fill="#2563eb">an</tspan> <tspan fill="#94a3b8" text-decoration="line-through">small</tspan> opening</text>
   <text x="856" y="291" font-size="10.5" fill="#94a3b8">indefinite article corrected (a → an)</text>
   <rect x="1146" y="244" width="52" height="22" rx="11" fill="#fff7ed" stroke="#ea580c" stroke-width="1"/>
@@ -146,6 +158,8 @@
   <text x="255" y="654" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Adjective group · 29/30 of 503 nouns</text>
   <rect x="147" y="668" width="216" height="24" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
   <text x="255" y="684" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">adjective-present variant</text>
+  <circle cx="131" cy="680" r="10" fill="#1e3a8a"/>
+  <text x="131" y="684.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
 
   <text x="255" y="744" text-anchor="middle" font-size="13" fill="#64748b" font-style="italic">joint training set</text>
 
@@ -168,12 +182,16 @@
   <text x="1036" y="712" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Test 1 · held-out adjective-group nouns</text>
   <rect x="928" y="726" width="216" height="24" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
   <text x="1036" y="742" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">adjective-present variant</text>
+  <circle cx="912" cy="738" r="10" fill="#1e3a8a"/>
+  <text x="912" y="742.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
 
   <!-- Evaluation: Test 2 -->
   <rect x="862" y="778" width="348" height="84" rx="10" fill="url(#gradGroup1)" stroke="#3b82f6" stroke-width="1.8"/>
   <text x="1036" y="812" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Test 2 · same held-out adjective-group nouns</text>
   <rect x="928" y="826" width="216" height="24" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
   <text x="1036" y="842" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">adjective-removed variant</text>
+  <circle cx="912" cy="838" r="10" fill="#1e3a8a"/>
+  <text x="912" y="842.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
 
   <!-- Arrows: training -> model -->
   <path d="M 470 658 Q 510 700 548 738" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
